@@ -9,6 +9,8 @@
 %%	Modulus (Remainder from division)	x %% y	
 %/%	Integer Division	x%/%y
 
+
+#Logical 
 ==	Equal	x == y	
 !=	Not equal	x != y	
 >	Greater than	x > y	
