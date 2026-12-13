@@ -22,6 +22,8 @@ apple, orange"
 cat("\n")
 Fruit_List
 cat(Fruit_List)
+
+# cat is used to concatenate 
 cat("\n")
 cat("\n")
 #Length of string 
