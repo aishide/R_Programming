@@ -1,3 +1,5 @@
+#code for exploratory data analysis 
+
 # Step 1: Create an assumed dataset
 students <- data.frame(
   Student_ID = c(101, 102, 103, 104, 105, 106),
